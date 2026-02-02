@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Game – World Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>AI Game – World Builder</h1>
+
+<!-- ================= CONTROLS ================= -->
+
+<div id="controls">
+  <button id="resetBtn">Reset</button>
+
+  <label class="switch">
+    <input type="checkbox" id="lockToggle">
+    <span class="slider"></span>
+  </label>
+  <span id="lockLabel">EDIT MODE</span>
+
+  <button id="replenishBtn" disabled>Replenish</button>
+
+  <span class="hint">
+    Arrow keys / buttons to move
+  </span>
+
+  <!-- ===== MOVE BUTTONS (single line) ===== -->
+  <div id="moveControls">
+    <button data-dir="up">↑</button>
+    <button data-dir="left">←</button>
+    <button data-dir="down">↓</button>
+    <button data-dir="right">→</button>
+  </div>
+</div>
+
+<!-- ================= INVENTORY ================= -->
+
+<div id="inventory">
+  <strong>Inventory:</strong>
+  Pickaxe: <span id="inv-pickaxe">0</span> |
+  Gold: <span id="inv-gold">0</span> |
+  Strength: <span id="inv-strength">5</span>
+</div>
+
+<!-- ================= EDITOR ================= -->
+
+<div id="editor">
+  <div id="palette"></div>
+  <canvas id="worldCanvas"></canvas>
+</div>
+
+<!-- ================= SCRIPT ================= -->
+
+<script src="app.js"></script>
+
+</body>
+</html>
