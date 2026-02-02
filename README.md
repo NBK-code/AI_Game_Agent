@@ -25,7 +25,7 @@ The game logic is intentionally simple so that **complex behavior emerges from t
 
 
 <p align="center">
-  <img src="docs/game_env.png" alt="Game View" width="25%">
+  <img src="docs/game_env.png" alt="Game View" width="100%">
 </p>
 
 ---
